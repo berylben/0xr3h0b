@@ -1,4 +1,4 @@
-import projectsData from '@/data/projectsData'
+import projectsData from '@/data/tools'
 import Card from '@/components/Card'
 import { genPageMetadata } from 'app/seo'
 
