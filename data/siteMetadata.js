@@ -16,7 +16,7 @@ const siteMetadata = {
   x: 'https://twitter.com/x',
   linkedin: 'https://www.linkedin.com/in/beryl-nyambego',
   instagram: 'https://www.instagram.com',
-  medium: 'https://medium.com',
+  medium: 'https://medium.com/@berylben966',
   locale: 'en-US',
   // set to true if you want a navbar fixed to the top
   stickyNav: false,
